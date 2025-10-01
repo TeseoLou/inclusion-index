@@ -8,18 +8,6 @@ The application enables users to search for venues such as restaurants, cafes, a
 
 With a tagline *“Guiding safer, more inclusive spaces”*, this website reflects the importance of visibility, allyship, and community knowledge-sharing. It empowers users to make informed decisions about where they spend their time, while also encouraging businesses to improve inclusivity standards.  
 
-### **Key Features**
-🚻 Accessible Toilets  
-🏳️‍🌈 Gender-Neutral Facilities  
-♿ Mobility Aid Friendly  
-✨ Cleanliness Standards  
-🩸 Menstrual Product Availability  
-🌈 Visible Allyship  
-👥 Inclusive Staff Culture  
-🛡️ Respectful Security  
-🆘 Safety Initiatives  
-🎧 Sensory Consideration  
-
 👉 The deployed site will be available here.  
 
 👉 You can access the full Polaris Project Board here.  
@@ -32,7 +20,7 @@ The checklist below outlines how **Polaris** will meet the Development Milestone
 ✔️ Design a clear data model (e.g., users, venues, reviews) with well-defined relationships.  
 ✔️ Provide full Create, Read, Update, Delete (CRUD) for records, with changes reflected immediately in the UI.  
 ✔️ Deliver a responsive, accessible User Interface (UI) with intuitive navigation and clear feedback.  
-✔️ Write clean, validated code with meaningful names.  
+✔️ Write clean, validated code with meaningful comments.  
 ✔️ Test functionality, usability, accessibility and responsiveness; document results and fixes.  
 ✔️ Use Git & GitHub with small, descriptive commits throughout development.  
 ✔️ Deploy to Heroku with no broken links or commented-out code and document the process.  
@@ -83,7 +71,7 @@ The Strategy Plane set the foundation for **Polaris**, aligning community needs 
 
 This was deliberately scoped to the Milestone 3 brief and my current skillset, prioritising an achievable MVP, while architecting for growth (modular data model, API abstraction, and layered UX). The aim was to deliver something solid now, but aim high enough to stretch skills and enable future iterations beyond this project.
 
-**Key questions that framed the project vision:**
+**Key Questions:**
 
 ❓ What are the creator’s goals beyond “it works”?  
 ❓ Who are the primary users and what do they need?  
@@ -93,26 +81,32 @@ This was deliberately scoped to the Milestone 3 brief and my current skillset, p
 
 These questions anchored the project’s purpose and informed user stories, schema design, permissions/moderation, and the map-first interface—ensuring that every feature is practical, meaningful, and grounded in real-world use.
 
+## 2.1.1 Initial Vision
+
+From the outset, my vision was to create something with real-world value: a tool that eases the isolation and anxiety many queer and trans people feel when seeking safe, welcoming venues. I wanted to affirm and validate people’s experiences in public spaces. **Polaris** would connect users to a community that understands.
+
+I set out to centre queer and trans customer experiences over performative signals, prioritising lived experiences and the practical details that actually affect safety and comfort (e.g., visible allyship, mobility-aid friendliness, sensory consideration and respectful security).
+
+As someone assigned female at birth (AFAB), raised and read as female for much of my life I bring lived insight into gendered safety dynamics (bathroom access, harassment risk, menstrual needs, and interactions with staff/security). That perspective fed into **Polaris’s** criteria and tone, ensuring it recognises intersectional realities and validates experiences that are often overlooked. 
+
+As a trans, non-binary, and autistic developer, I envisioned a neuroqueer-by-design product: predictable layouts, low cognitive load, clear language, readable contrast, and keyboard-first navigation. The aim was for the interface to feel calm, welcoming, and trustworthy so using it felt comfortable and in control.
+
+I also wanted to create a visible network of safer spaces and allies, without the dangers of getting swept up in content. That meant signal over noise: concise, structured reviews instead of infinite feeds; no engagement bait, no algorithmic distractions, and privacy by default. The focus would be wayfinding and care, not content consumption.
+
+This was community-first while also encouraging businesses to be better by surfacing clear, actionable cues from real reviews. For the initial release, I scoped an achievable MVP, find places quickly, share structured feedback, and feel safer faster, while leaving room to grow with deeper filters, richer guidance, and expanded community features.
+
+In short, my vision was a map of trust: a simple, supportive way to find and share safer spaces... built with care, community, and accessibility at its core.
 
 
+**Key Features**:  
 
-
-
-
-
-For this project, UX focuses on a map-first flow that feels simple and familiar across mobile, tablet and desktop devices. A clean list and clear venue cards keep the essentials front and centre without clutter.
-
-Prioritising UX means users can quickly search, filter, and add reviews with minimal friction. Immediate, gentle feedback keeps people oriented and reduces cognitive load.
-
-The design stays minimal and considerate, using accessible patterns (keyboard-friendly navigation, readable contrast, clear focus states) so choices feel calm and confident centering queer and trans customer experience over performative signals.
-
-
-
-
-
-Prioritising UX ensures users can immediately understand how to **search**, **filter**, and **select** venues, as well as **contribute reviews** with minimal friction. Interactions provide **clear, immediate feedback** (form validation, success/error toasts, loading and empty states), and the design follows **WCAG-aware accessibility** practices: semantic HTML, ARIA landmarks, keyboard navigation, focus indicators, and colour-contrast-safe palettes. This approach aligns with the Project 3 assessment goals by pairing an intuitive, accessible UI with robust data capture—supporting confident decision-making for LGBTQIA+ users and allies while encouraging thoughtful, community-driven contributions.
-
-
-With intentions to affirm validate users experiences in the public world, **Polaris** connects users to a community who understand. 
-
-This web application centres queer and trans customer experiences over performative signals, prioritising lived experiences and practical details that actually affect safety and comfort.
+🚻 Accessible Toilets  
+🏳️‍🌈 Gender-Neutral Facilities  
+♿ Mobility Aid Friendly  
+✨ Cleanliness Standards  
+🩸 Menstrual Product Availability  
+🌈 Visible Allyship  
+👥 Inclusive Staff Culture  
+🛡️ Respectful Security  
+🆘 Safety Initiatives  
+🎧 Sensory Consideration  
