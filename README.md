@@ -76,7 +76,7 @@ This was deliberately scoped to the Milestone 3 brief and my current skillset, p
 ❓ What are the creator’s goals beyond “it works”?  
 ❓ Who are the primary users and what do they need?  
 ❓ What is the MVP vs. future scope?  
-❓ How do we lead on accessibility and performance?  
+❓ How do it lead on accessibility and performance?  
 ❓ How will success be measured?
 
 These questions anchored the project’s purpose and informed user stories, schema design, permissions/moderation, and the map-first interface—ensuring that every feature is practical, meaningful, and grounded in real-world use.
