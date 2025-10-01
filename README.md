@@ -1,131 +1,118 @@
-![CI logo](https://codeinstitute.s3.amazonaws.com/fullstack/ci_logo_small.png)
+# **Polaris**  
 
-Welcome USER_NAME,
+# **1. Overview** 
 
-This is the Code Institute student template for Gitpod. We have preinstalled all of the tools you need to get started. It's perfectly ok to use this template as the basis for your project submissions.
+**Polaris** is a community-driven web application designed to guide users toward safer and more inclusive public spaces. Inspired by the North Star, historically a symbol of guidance and direction, **Polaris** serves as a trusted resource for LGBTQIA+ individuals and allies when navigating everyday environments.  
 
-You can safely delete this README.md file or change it for your own project. Please do read it at least once, though! It contains some important information about Gitpod and the extensions we use. Some of this information has been updated since the video content was created. The last update to this file was: **June 18, 2024**
+The application enables users to search for venues such as restaurants, cafes, and public areas, and contribute reviews that highlight important factors including accessibility, inclusivity, and safety. By combining user-generated feedback with clear key features, **Polaris** creates a platform where inclusivity becomes visible, accessible, and celebrated.  
 
-## Gitpod Reminders
+With a tagline *“Guiding safer, more inclusive spaces”*, this website reflects the importance of visibility, allyship, and community knowledge-sharing. It empowers users to make informed decisions about where they spend their time, while also encouraging businesses to improve inclusivity standards.  
 
-To run a frontend (HTML, CSS, Javascript only) application in Gitpod, in the terminal, type:
+### **Key Features**
+🚻 Accessible Toilets  
+🏳️‍🌈 Gender-Neutral Facilities  
+♿ Mobility Aid Friendly  
+✨ Cleanliness Standards  
+🩸 Menstrual Product Availability  
+🌈 Visible Allyship  
+👥 Inclusive Staff Culture  
+🛡️ Respectful Security  
+🆘 Safety Initiatives  
+🎧 Sensory Consideration  
 
-`python3 -m http.server`
+👉 The deployed site will be available here.  
 
-A blue button should appear to click: _Make Public_,
+👉 You can access the full Polaris Project Board here.  
 
-Another blue button should appear to click: _Open Browser_.
+## **1.1. Project Criteria** 
 
-To run a backend Python file, type `python3 app.py` if your Python file is named `app.py`, of course.
+The checklist below outlines how **Polaris** will meet the Development Milestone in this project. 
 
-A blue button should appear to click: _Make Public_,
+✔️ Build a full-stack Django app using HTML, CSS, JavaScript, Python and a relational database (PostgreSQL).  
+✔️ Design a clear data model (e.g., users, venues, reviews) with well-defined relationships.  
+✔️ Provide full Create, Read, Update, Delete (CRUD) for records, with changes reflected immediately in the UI.  
+✔️ Deliver a responsive, accessible User Interface (UI) with intuitive navigation and clear feedback.  
+✔️ Write clean, validated code with meaningful names.  
+✔️ Test functionality, usability, accessibility and responsiveness; document results and fixes.  
+✔️ Use Git & GitHub with small, descriptive commits throughout development.  
+✔️ Deploy to Heroku with no broken links or commented-out code and document the process.  
+✔️ Maintain config & dependencies in one place.  
+✔️ Provide comprehensive README documentation: purpose & rationale, UX, data schema, features, debugging, testing, deployment, and attribution of third-party resources.
 
-Another blue button should appear to click: _Open Browser_.
+## **1.2 Web Developer Showcase**
 
-By Default, Gitpod gives you superuser security privileges. Therefore, you do not need to use the `sudo` (superuser do) command in the bash terminal in any of the lessons.
+As a developer in training, **Polaris** is the platform through which I demonstrate the following skills:
 
-To log into the Heroku toolbelt CLI:
+⭐ Designing a relational data model (Users, Venues, Reviews, Features) with clear relationships and migrations using the Django ORM.  
+⭐ Building full CRUD with class-based views and ModelForms, including validation, messages, and immediate UI updates.  
+⭐ Implementing search, filter, sort, pagination, and aggregated ratings to surface useful venue insights.  
+⭐ Integrating a map & geocoding API to help users locate/select venues within a familiar mapping experience.  
+⭐ Creating a responsive, accessible UI using Bootstrap 5 and custom CSS (semantic HTML, ARIA landmarks, clear focus states).  
+⭐ Applying User Experience (UX) & accessibility best practices: visual hierarchy, color contrast, keyboard navigation, and clear form error/success feedback.  
+⭐ Implementing authentication & authorization: signup/login/logout, user profiles, object-level permissions (edit/delete own reviews), and staff moderation.  
+⭐ Writing clean, validated code (PEP8 Python, valid HTML/CSS, and modern ES6+ JavaScript) with meaningful naming and a clear, scalable project structure.  
+⭐ Conducting testing: unit tests for models/views/forms and a manual test plan for functionality, usability, accessibility, and responsiveness; documenting results and fixes.  
+⭐ Managing config & deployment: environment variables, separate dev/prod settings, `requirements.txt` and `Procfile`, and secure Heroku deployment (`DEBUG=False`, `ALLOWED_HOSTS`, static files).  
+⭐ Using Git & GitHub for full lifecycle management with small, descriptive commits, issues, and a project board for traceability.  
+⭐ Providing comprehensive documentation in the README: rationale & goals, UX strategy, data schema (ERD), features, debugging/testing, deployment, and attribution.
 
-1. Log in to your Heroku account and go to *Account Settings* in the menu under your avatar.
-2. Scroll down to the *API Key* and click *Reveal*
-3. Copy the key
-4. In Gitpod, from the terminal, run `heroku_config`
-5. Paste in your API key when asked
+## **1.3 Key Goals**
 
-You can now use the `heroku` CLI program - try running `heroku apps` to confirm it works. This API key is unique and private to you, so do not share it. If you accidentally make it public, you can create a new one with _Regenerate API Key_.
+The **Polaris** project focuses on achieving the following:
 
-### Connecting your Mongo database
+⚽ Deliver a map-first discovery experience to find inclusive, safe venues with search, filters, and ratings.  
+⚽ Integrate a maps/geocoding API for venue lookup, pin placement, and routing, with graceful error handling and rate-limit awareness.  
+⚽ Enable community reviews using concise, structured criteria (e.g., Accessible Toilets, Gender-Neutral Facilities, Mobility Aid Friendly) plus optional comments.  
+⚽ Provide account authentication & permissions, so users manage their own reviews while moderators maintain quality.  
+⚽ Surface safety signals and include basic report/flag moderation.  
+⚽ Build with accessibility by design (WCAG-aware: keyboard support, ARIA, contrast, focus states) across a responsive UI.  
+⚽ Ensure data integrity via a well-defined relational schema, validation, and duplicate prevention.  
+⚽ Demonstrate full-stack proficiency with Django, PostgreSQL, Python, JQuery, JavaScript, Bootstrap, CSS and HTML.  
+⚽ Achieve reliable deployment to Heroku using environment variables, secure settings, and clean build assets.  
+⚽ Document and verify through testing (manual/automated where appropriate) and a comprehensive README covering rationale, UX, schema, features, debugging, deployment, and attribution.
 
-- **Connect to Mongo CLI on a IDE**
-- navigate to your MongoDB Clusters Sandbox
-- click **"Connect"** button
-- select **"Connect with the MongoDB shell"**
-- select **"I have the mongo shell installed"**
-- choose **mongosh (2.0 or later)** for : **"Select your mongo shell version"**
-- choose option: **"Run your connection string in your command line"**
-- in the terminal, paste the copied code `mongo "mongodb+srv://<CLUSTER-NAME>.mongodb.net/<DBname>" --apiVersion 1 --username <USERNAME>`
-  - replace all `<angle-bracket>` keys with your own data
-- enter password _(will not echo **\*\*\*\*** on screen)_
+# **2. User Experience**
 
-------
+Polaris puts UX at its centre to reduce the real anxiety of finding safe spaces and help users feel at home. As a project about inclusion, it aims to lead on accessibility; being calm, clear, and trustworthy from first click.
 
-## Release History
+Together, these choices create an intuitive, inclusive interface that supports confident discovery and community contributions.
 
-We continually tweak and adjust this template to help give you the best experience. Here is the version history:
+## **2.1 Strategy**
 
-**June 18, 2024,** Add Mongo back into template
+The Strategy Plane set the foundation for **Polaris**, aligning community needs with creator intent and guiding every decision in design and development. By framing the project early, **Polaris** stays purpose-driven: reducing the anxiety of finding safe spaces, centring queer and trans experiences, and meeting the Project 3 criteria for a robust, database-backed product.
 
-**June 14, 2024,** Temporarily remove Mongo until the key issue is resolved
+This was deliberately scoped to the Milestone 3 brief and my current skillset, prioritising an achievable MVP, while architecting for growth (modular data model, API abstraction, and layered UX). The aim was to deliver something solid now, but aim high enough to stretch skills and enable future iterations beyond this project.
 
-**May 28 2024:** Fix Mongo and Links installs
+**Key questions that framed the project vision:**
 
-**April 26 2024:** Update node version to 16
+❓ What are the creator’s goals beyond “it works”?  
+❓ Who are the primary users and what do they need?  
+❓ What is the MVP vs. future scope?  
+❓ How do we lead on accessibility and performance?  
+❓ How will success be measured?
 
-**September 20 2023:** Update Python version to 3.9.17.
+These questions anchored the project’s purpose and informed user stories, schema design, permissions/moderation, and the map-first interface—ensuring that every feature is practical, meaningful, and grounded in real-world use.
 
-**September 1 2021:** Remove `PGHOSTADDR` environment variable.
 
-**July 19 2021:** Remove `font_fix` script now that the terminal font issue is fixed.
 
-**July 2 2021:** Remove extensions that are not available in Open VSX.
 
-**June 30 2021:** Combined the P4 and P5 templates into one file, added the uptime script. See the FAQ at the end of this file.
 
-**June 10 2021:** Added: `font_fix` script and alias to fix the Terminal font issue
 
-**May 10 2021:** Added `heroku_config` script to allow Heroku API key to be stored as an environment variable.
 
-**April 7 2021:** Upgraded the template for VS Code instead of Theia.
 
-**October 21 2020:** Versions of the HTMLHint, Prettier, Bootstrap4 CDN and Auto Close extensions updated. The Python extension needs to stay the same version for now.
+For this project, UX focuses on a map-first flow that feels simple and familiar across mobile, tablet and desktop devices. A clean list and clear venue cards keep the essentials front and centre without clutter.
 
-**October 08 2020:** Additional large Gitpod files (`core.mongo*` and `core.python*`) are now hidden in the Explorer, and have been added to the `.gitignore` by default.
+Prioritising UX means users can quickly search, filter, and add reviews with minimal friction. Immediate, gentle feedback keeps people oriented and reduces cognitive load.
 
-**September 22 2020:** Gitpod occasionally creates large `core.Microsoft` files. These are now hidden in the Explorer. A `.gitignore` file has been created to make sure these files will not be committed, along with other common files.
+The design stays minimal and considerate, using accessible patterns (keyboard-friendly navigation, readable contrast, clear focus states) so choices feel calm and confident centering queer and trans customer experience over performative signals.
 
-**April 16 2020:** The template now automatically installs MySQL instead of relying on the Gitpod MySQL image. The message about a Python linter not being installed has been dealt with, and the set-up files are now hidden in the Gitpod file explorer.
 
-**April 13 2020:** Added the _Prettier_ code beautifier extension instead of the code formatter built-in to Gitpod.
 
-**February 2020:** The initialisation files now _do not_ auto-delete. They will remain in your project. You can safely ignore them. They just make sure that your workspace is configured correctly each time you open it. It will also prevent the Gitpod configuration popup from appearing.
 
-**December 2019:** Added Eventyret's Bootstrap 4 extension. Type `!bscdn` in a HTML file to add the Bootstrap boilerplate. Check out the <a href="https://github.com/Eventyret/vscode-bcdn" target="_blank">README.md file at the official repo</a> for more options.
 
-------
+Prioritising UX ensures users can immediately understand how to **search**, **filter**, and **select** venues, as well as **contribute reviews** with minimal friction. Interactions provide **clear, immediate feedback** (form validation, success/error toasts, loading and empty states), and the design follows **WCAG-aware accessibility** practices: semantic HTML, ARIA landmarks, keyboard navigation, focus indicators, and colour-contrast-safe palettes. This approach aligns with the Project 3 assessment goals by pairing an intuitive, accessible UI with robust data capture—supporting confident decision-making for LGBTQIA+ users and allies while encouraging thoughtful, community-driven contributions.
 
-## FAQ about the uptime script
 
-**Why have you added this script?**
+With intentions to affirm validate users experiences in the public world, **Polaris** connects users to a community who understand. 
 
-It will help us to calculate how many running workspaces there are at any one time, which greatly helps us with cost and capacity planning. It will help us decide on the future direction of our cloud-based IDE strategy.
-
-**How will this affect me?**
-
-For everyday usage of Gitpod, it doesn’t have any effect at all. The script only captures the following data:
-
-- An ID that is randomly generated each time the workspace is started.
-- The current date and time
-- The workspace status of “started” or “running”, which is sent every 5 minutes.
-
-It is not possible for us or anyone else to trace the random ID back to an individual, and no personal data is being captured. It will not slow down the workspace or affect your work.
-
-**So….?**
-
-We want to tell you this so that we are being completely transparent about the data we collect and what we do with it.
-
-**Can I opt out?**
-
-Yes, you can. Since no personally identifiable information is being captured, we'd appreciate it if you let the script run; however if you are unhappy with the idea, simply run the following commands from the terminal window after creating the workspace, and this will remove the uptime script:
-
-```
-pkill uptime.sh
-rm .vscode/uptime.sh
-```
-
-**Anything more?**
-
-Yes! We'd strongly encourage you to look at the source code of the `uptime.sh` file so that you know what it's doing. As future software developers, it will be great practice to see how these shell scripts work.
-
----
-
-Happy coding!
+This web application centres queer and trans customer experiences over performative signals, prioritising lived experiences and practical details that actually affect safety and comfort.
